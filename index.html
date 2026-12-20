@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Renta de montacargas en Monterrey | Cotización Inmediata</title>
+  <meta name="description" content="Renta de montacargas industriales, eléctricos, de gas LP, diésel y todo terreno en Monterrey, Apodaca, Guadalupe, San Nicolás, Escobedo y Santa Catarina. Entrega directa en planta o bodega." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Barlow Condensed"', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            industrial: {
+              950: '#0b0d10',
+              900: '#12161c',
+              800: '#1b212a',
+              amber: '#f59e0b',
+              amberHover: '#d97706',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .hazard-stripe {
+      background: repeating-linear-gradient(
+        -45deg,
+        #f59e0b,
+        #f59e0b 12px,
+        #12161c 12px,
+        #12161c 24px
+      );
+    }
+  </style>
+</head>
+<body class="bg-industrial-950 text-zinc-100 font-sans antialiased selection:bg-amber-500 selection:text-zinc-950">
+
+  <!-- Barra superior de contacto -->
+  <div class="bg-zinc-900 border-b border-zinc-800 text-xs text-zinc-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+        <span>Disponibilidad inmediata en Monterrey, N.L. y Área Metropolitana</span>
+      </div>
+      <div class="flex items-center gap-4 font-medium">
+        <a href="tel:+528134774194" class="hover:text-amber-400 transition">Tel: 81 3477 4194</a>
+        <span class="text-zinc-600">|</span>
+        <a href="https://wa.me/528134774194?text=Hola%2C%20me%20interesa%20cotizar%20la%20renta%20de%20un%20montacargas%20en%20Monterrey." target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 transition">WhatsApp Directo &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navegación principal -->
+  <header class="sticky top-0 z-50 bg-industrial-950/90 backdrop-blur-md border-b border-zinc-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded bg-amber-500 text-zinc-950 flex items-center justify-center font-display font-extrabold text-2xl tracking-tighter shadow-lg shadow-amber-500/20">
+          MT
+        </div>
+        <div>
+          <span class="block font-display font-extrabold text-lg sm:text-xl leading-none tracking-wide text-white uppercase">
+            Renta de Montacargas
+          </span>
+          <span class="block text-[11px] font-semibold tracking-[0.2em] text-amber-400 uppercase mt-0.5">
+            Monterrey &bull; Carga Industrial
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-300">
+        <a href="#equipos" class="hover:text-white transition">Flota Disponible</a>
+        <a href="#aplicaciones" class="hover:text-white transition">Sectores</a>
+        <a href="#cobertura" class="hover:text-white transition">Cobertura Monterrey</a>
+        <a href="#cotizar" class="hover:text-white transition">Cotizador</a>
+      </nav>
+
+      <a href="https://wa.me/528134774194?text=Hola%2C%20necesito%20cotizar%20renta%20de%20montacargas%20en%20Monterrey." target="_blank" rel="noopener"
+         class="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-zinc-950 font-bold text-sm px-4 py-2.5 rounded transition shadow-lg shadow-amber-500/15">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 005.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 01-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 012.9 7c0 5.45-4.44 9.89-9.89 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg>
+        <span>81 3477 4194</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden border-b border-zinc-800">
+    <div class="absolute inset-0 z-0">
+      <img
+        src="https://www.linde-mh.com/media/Global-Content/03_Solutions_Loesungen/Applications/very_narrow-aisle-K-moving-043_RGB_16x9w1920.jpg"
+        onerror="this.onerror=null;this.src='https://images.pexels.com/photos/14688876/pexels-photo-14688876.jpeg?cs=tinysrgb&dpr=1&w=500';"
+        alt="Montacargas industrial operando en nave de Monterrey"
+        class="w-full h-full object-cover object-center opacity-30"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-industrial-950 via-industrial-950/90 to-industrial-950/50"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold uppercase tracking-wider mb-6">
+          <span>Servicio en Monterrey y Parques Industriales de Nuevo León</span>
+        </div>
+
+        <h1 class="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl uppercase tracking-tight text-white leading-[0.98]">
+          Renta de <span class="text-amber-400">montacargas</span> en Monterrey
+        </h1>
+
+        <p class="mt-6 text-lg text-zinc-300 leading-relaxed max-w-2xl">
+          Montacargas de combustión (gas LP y diésel), eléctricos de pasillo, patines eléctricos y manipuladores telescópicos listos para trabajar. Planes de renta por día, semana o mes con entrega directa en tu planta, bodega u obra.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center gap-4">
+          <a href="#cotizar" class="bg-amber-500 hover:bg-amber-400 text-zinc-950 font-bold px-7 py-4 rounded text-sm uppercase tracking-wider transition shadow-xl shadow-amber-500/20">
+            Solicitar Cotización Rápida
+          </a>
+          <a href="https://wa.me/528134774194?text=Hola%2C%20quiero%20consultar%20disponibilidad%20de%20montacargas%20en%20Monterrey." target="_blank" rel="noopener"
+             class="bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-white font-semibold px-7 py-4 rounded text-sm uppercase tracking-wider transition">
+            Hablar por WhatsApp
+          </a>
+        </div>
+
+        <div class="mt-12 grid grid-cols-3 gap-6 pt-8 border-t border-zinc-800/90 max-w-xl">
+          <div>
+            <p class="font-display font-extrabold text-3xl text-amber-400">24/7</p>
+            <p class="text-xs text-zinc-400 uppercase tracking-wider mt-1">Atención y soporte</p>
+          </div>
+          <div>
+            <p class="font-display font-extrabold text-3xl text-white">100%</p>
+            <p class="text-xs text-zinc-400 uppercase tracking-wider mt-1">Unidades revisadas</p>
+          </div>
+          <div>
+            <p class="font-display font-extrabold text-3xl text-white">Flexible</p>
+            <p class="text-xs text-zinc-400 uppercase tracking-wider mt-1">Día, semana o mes</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="h-2 w-full hazard-stripe"></div>
+  </section>
+
+  <!-- Catálogo de Flota -->
+  <section id="equipos" class="py-20 bg-industrial-900 border-b border-zinc-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+        <div>
+          <span class="text-amber-400 font-bold text-xs uppercase tracking-[0.2em]">Flota Industrial</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-5xl uppercase text-white mt-2">
+            Equipos disponibles para renta
+          </h2>
+        </div>
+        <p class="text-zinc-400 text-sm max-w-md">
+          Unidades listas para carga y descarga de tráileres, estiba en racks y maniobras pesadas en el área metropolitana de Monterrey.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Card 1: Montacargas Gas LP / Diésel -->
+        <article class="bg-industrial-950 border border-zinc-800 rounded-lg overflow-hidden flex flex-col group hover:border-amber-500/60 transition">
+          <div class="h-52 overflow-hidden bg-zinc-900 relative">
+            <img
+              src="https://images.pexels.com/photos/14688876/pexels-photo-14688876.jpeg?cs=tinysrgb&dpr=1&w=500"
+              onerror="this.onerror=null;this.src='https://www.linde-mh.com/media/Global-Content/03_Solutions_Loesungen/Applications/very_narrow-aisle-K-moving-043_RGB_16x9w1920.jpg';"
+              alt="Montacargas industrial de combustión en almacén"
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            />
+            <span class="absolute top-3 left-3 bg-zinc-950/90 border border-zinc-700 text-amber-400 text-[11px] font-bold uppercase px-2.5 py-1 rounded">
+              Combustión
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-display font-bold text-2xl uppercase text-white">Montacargas Gas LP / Diésel</h3>
+              <p class="text-sm text-zinc-400 mt-2 leading-relaxed">
+                Ideales para patios de maniobra, carga y descarga de plataformas y trabajo continuo en exteriores o naves ventiladas.
+              </p>
+              <ul class="mt-4 space-y-1.5 text-xs text-zinc-300">
+                <li>&bull; Capacidades de 2.5, 3, 5 y hasta 7 toneladas</li>
+                <li>&bull; Mástil triple con desplazador lateral</li>
+                <li>&bull; Llantas neumáticas o rudomatic</li>
+              </ul>
+            </div>
+            <button onclick="seleccionarEquipo('Montacargas Gas LP / Diésel')" class="mt-6 w-full py-2.5 px-4 rounded bg-zinc-900 hover:bg-amber-500 text-zinc-200 hover:text-zinc-950 border border-zinc-700 hover:border-amber-500 text-xs font-bold uppercase tracking-wider transition">
+              Cotizar Montacargas
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2: Montacargas Eléctricos -->
+        <article class="bg-industrial-950 border border-zinc-800 rounded-lg overflow-hidden flex flex-col group hover:border-amber-500/60 transition">
+          <div class="h-52 overflow-hidden bg-zinc-900 relative">
+            <img
+              src="https://www.linde-mh.com/media/Global-Content/03_Solutions_Loesungen/Applications/very_narrow-aisle-K-moving-043_RGB_16x9w1920.jpg"
+              onerror="this.onerror=null;this.src='https://www.prolifttoyota.com/sites/default/files/styles/448x376/public/2024-11/5050_Electric%20Forklift%20with%20Industrial%20Battery.jpg.webp?itok=cxD-Ii_M';"
+              alt="Montacargas eléctrico operando en pasillo angosto de almacén"
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            />
+            <span class="absolute top-3 left-3 bg-zinc-950/90 border border-zinc-700 text-amber-400 text-[11px] font-bold uppercase px-2.5 py-1 rounded">
+              Cero Emisiones
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-display font-bold text-2xl uppercase text-white">Montacargas Eléctricos</h3>
+              <p class="text-sm text-zinc-400 mt-2 leading-relaxed">
+                Diseñados para almacenes cerrados, industria alimenticia, farmacéutica y pasillos angostos con estantería alta.
+              </p>
+              <ul class="mt-4 space-y-1.5 text-xs text-zinc-300">
+                <li>&bull; Operación silenciosa sin humo ni olor</li>
+                <li>&bull; Excelente radio de giro en interiores</li>
+                <li>&bull; Incluye cargador industrial</li>
+              </ul>
+            </div>
+            <button onclick="seleccionarEquipo('Montacargas Eléctrico')" class="mt-6 w-full py-2.5 px-4 rounded bg-zinc-900 hover:bg-amber-500 text-zinc-200 hover:text-zinc-950 border border-zinc-700 hover:border-amber-500 text-xs font-bold uppercase tracking-wider transition">
+              Cotizar Eléctrico
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 3: Patines y Apiladores -->
+        <article class="bg-industrial-950 border border-zinc-800 rounded-lg overflow-hidden flex flex-col group hover:border-amber-500/60 transition">
+          <div class="h-52 overflow-hidden bg-zinc-900 relative">
+            <img
+              src="https://www.toyotaforklift.com/content/dam/tmh/marketing/en/product-media/lifts/electric-pallet-jacks/electric-walkie-pallet-jack/pallet-jacks-and-walkies-in-warehouse-applications.jpg"
+              onerror="this.onerror=null;this.src='https://images.pexels.com/photos/14688876/pexels-photo-14688876.jpeg?cs=tinysrgb&dpr=1&w=500';"
+              alt="Patín eléctrico moviendo tarima en centro de distribución"
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            />
+            <span class="absolute top-3 left-3 bg-zinc-950/90 border border-zinc-700 text-amber-400 text-[11px] font-bold uppercase px-2.5 py-1 rounded">
+              Logística Interior
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-display font-bold text-2xl uppercase text-white">Patines Eléctricos</h3>
+              <p class="text-sm text-zinc-400 mt-2 leading-relaxed">
+                Agiliza el movimiento de tarimas, carga de cajas secas y surtido diario en bodegas y centros de distribución.
+              </p>
+              <ul class="mt-4 space-y-1.5 text-xs text-zinc-300">
+                <li>&bull; Modelos de hombre caminando y a bordo</li>
+                <li>&bull; Capacidades de 1.5 a 2.5 toneladas</li>
+                <li>&bull; Bajo mantenimiento y fácil operación</li>
+              </ul>
+            </div>
+            <button onclick="seleccionarEquipo('Patín Eléctrico / Apilador')" class="mt-6 w-full py-2.5 px-4 rounded bg-zinc-900 hover:bg-amber-500 text-zinc-200 hover:text-zinc-950 border border-zinc-700 hover:border-amber-500 text-xs font-bold uppercase tracking-wider transition">
+              Cotizar Patín
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 4: Manipuladores Telescópicos -->
+        <article class="bg-industrial-950 border border-zinc-800 rounded-lg overflow-hidden flex flex-col group hover:border-amber-500/60 transition">
+          <div class="h-52 overflow-hidden bg-zinc-900 relative">
+            <img
+              src="https://sanyglobal-img.sany.com.cn/sanyglobal-com-prd/prod/20251107/Three-telehandlers-side-by-side_113550.jpg"
+              onerror="this.onerror=null;this.src='https://a-us.storyblok.com/f/1005140/1000x616/49bab539db/telehandlers.jpeg';"
+              alt="Manipuladores telescópicos para construcción y carga pesada"
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            />
+            <span class="absolute top-3 left-3 bg-zinc-950/90 border border-zinc-700 text-amber-400 text-[11px] font-bold uppercase px-2.5 py-1 rounded">
+              Todo Terreno
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-display font-bold text-2xl uppercase text-white">Telehandlers</h3>
+              <p class="text-sm text-zinc-400 mt-2 leading-relaxed">
+                Manipuladores telescópicos para elevación de materiales pesados en terracería y construcción de naves.
+              </p>
+              <ul class="mt-4 space-y-1.5 text-xs text-zinc-300">
+                <li>&bull; Alcance de altura hasta 17 metros</li>
+                <li>&bull; Tracción 4x4 y estabilizadores hidráulicos</li>
+                <li>&bull; Horquillas para tarima o aditamentos</li>
+              </ul>
+            </div>
+            <button onclick="seleccionarEquipo('Manipulador Telescópico')" class="mt-6 w-full py-2.5 px-4 rounded bg-zinc-900 hover:bg-amber-500 text-zinc-200 hover:text-zinc-950 border border-zinc-700 hover:border-amber-500 text-xs font-bold uppercase tracking-wider transition">
+              Cotizar Telehandler
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Aplicaciones y Cobertura en Monterrey -->
+  <section id="aplicaciones" class="py-20 bg-industrial-950 border-b border-zinc-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6 space-y-6">
+        <span class="text-amber-400 font-bold text-xs uppercase tracking-[0.2em]">Operación Sin Detenciones</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-5xl uppercase text-white leading-tight">
+          Respaldo técnico y entrega directa en tu planta o bodega
+        </h2>
+        <p class="text-zinc-300 text-sm sm:text-base leading-relaxed">
+          Entregamos montacargas inspeccionados y listos para trabajar desde el primer minuto en todo el corredor industrial de Monterrey y Nuevo León.
+        </p>
+
+        <div class="grid sm:grid-cols-2 gap-4 pt-2">
+          <div class="p-4 rounded bg-zinc-900/80 border border-zinc-800">
+            <h3 class="font-bold text-white text-sm uppercase">Parques Industriales y Manufactura</h3>
+            <p class="text-xs text-zinc-400 mt-1">Movimiento de maquinaria, materia prima, troqueles y líneas de ensamble.</p>
+          </div>
+          <div class="p-4 rounded bg-zinc-900/80 border border-zinc-800">
+            <h3 class="font-bold text-white text-sm uppercase">Cedis y Logística</h3>
+            <p class="text-xs text-zinc-400 mt-1">Carga y descarga de tráileres, estiba en racks y cobertura de picos de demanda.</p>
+          </div>
+          <div class="p-4 rounded bg-zinc-900/80 border border-zinc-800">
+            <h3 class="font-bold text-white text-sm uppercase">Construcción y Obra Civil</h3>
+            <p class="text-xs text-zinc-400 mt-1">Descarga de acero, block, tarimas y equipo en terracería o nave en proceso.</p>
+          </div>
+          <div class="p-4 rounded bg-zinc-900/80 border border-zinc-800">
+            <h3 class="font-bold text-white text-sm uppercase">Maniobras y Proyectos</h3>
+            <p class="text-xs text-zinc-400 mt-1">Esquemas flexibles por día, semana o mes con traslado programado.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="cobertura" class="lg:col-span-6 bg-industrial-900 border border-zinc-800 rounded-xl p-8">
+        <span class="text-amber-400 font-bold text-xs uppercase tracking-[0.2em]">Cobertura Regional</span>
+        <h3 class="font-display font-extrabold text-3xl uppercase text-white mt-2">
+          Atención en Monterrey y Área Metropolitana
+        </h3>
+        <p class="text-sm text-zinc-400 mt-3">
+          Coordinamos envíos y recolección puntual directamente en tu ubicación:
+        </p>
+
+        <div class="mt-6 grid grid-cols-2 gap-3 text-sm">
+          <div class="flex items-center gap-2.5 bg-zinc-950/80 border border-zinc-800 px-3.5 py-2.5 rounded">
+            <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+            <span>Monterrey Centro y Norte</span>
+          </div>
+          <div class="flex items-center gap-2.5 bg-zinc-950/80 border border-zinc-800 px-3.5 py-2.5 rounded">
+            <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+            <span>Apodaca y Parques Ind.</span>
+          </div>
+          <div class="flex items-center gap-2.5 bg-zinc-950/80 border border-zinc-800 px-3.5 py-2.5 rounded">
+            <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+            <span>San Nicolás de los Garza</span>
+          </div>
+          <div class="flex items-center gap-2.5 bg-zinc-950/80 border border-zinc-800 px-3.5 py-2.5 rounded">
+            <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+            <span>Guadalupe y Juárez</span>
+          </div>
+          <div class="flex items-center gap-2.5 bg-zinc-950/80 border border-zinc-800 px-3.5 py-2.5 rounded">
+            <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+            <span>Escobedo y El Carmen</span>
+          </div>
+          <div class="flex items-center gap-2.5 bg-zinc-950/80 border border-zinc-800 px-3.5 py-2.5 rounded">
+            <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+            <span>Santa Catarina y García</span>
+          </div>
+        </div>
+
+        <div class="mt-8 p-4 rounded-lg bg-amber-500/10 border border-amber-500/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <p class="text-xs uppercase font-bold text-amber-400">¿No sabes qué capacidad o mástil necesitas?</p>
+            <p class="text-sm text-zinc-200 mt-0.5">Te asesoramos sin compromiso por teléfono o WhatsApp.</p>
+          </div>
+          <a href="tel:+528134774194" class="shrink-0 bg-amber-500 hover:bg-amber-400 text-zinc-950 font-bold text-xs uppercase px-4 py-3 rounded transition text-center">
+            Llamar 81 3477 4194
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cotizador Directo a WhatsApp -->
+  <section id="cotizar" class="py-20 bg-industrial-900">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-industrial-950 border border-zinc-800 rounded-xl p-6 sm:p-10 shadow-2xl">
+        <div class="text-center max-w-xl mx-auto">
+          <span class="text-amber-400 font-bold text-xs uppercase tracking-[0.2em]">Respuesta Inmediata</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-5xl uppercase text-white mt-2">
+            Cotiza tu montacargas en Monterrey
+          </h2>
+          <p class="text-sm text-zinc-400 mt-2">
+            Selecciona el equipo y el tiempo estimado; al enviar se abrirá tu WhatsApp listo con los datos para cotizarte al momento.
+          </p>
+        </div>
+
+        <form id="quoteForm" class="mt-8 grid sm:grid-cols-2 gap-5">
+          <div>
+            <label for="equipo" class="block text-xs font-bold uppercase tracking-wider text-zinc-300 mb-2">Equipo requerido</label>
+            <select id="equipo" required class="w-full bg-zinc-900 border border-zinc-700 rounded px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-500">
+              <option value="Montacargas Gas LP / Diésel">Montacargas Gas LP / Diésel (2.5 - 7 Ton)</option>
+              <option value="Montacargas Eléctrico">Montacargas Eléctrico (Pasillo / Interior)</option>
+              <option value="Patín Eléctrico / Apilador">Patín Eléctrico / Apilador</option>
+              <option value="Manipulador Telescópico">Manipulador Telescópico (Telehandler)</option>
+              <option value="Varios equipos / Asesoría">Varios equipos / Necesito asesoría</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="tiempo" class="block text-xs font-bold uppercase tracking-wider text-zinc-300 mb-2">Tiempo de renta</label>
+            <select id="tiempo" required class="w-full bg-zinc-900 border border-zinc-700 rounded px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-500">
+              <option value="Por día (1 a 3 días)">Por día (1 a 3 días)</option>
+              <option value="Por semana">Por semana</option>
+              <option value="Por mes / Proyecto">Por mes / Proyecto</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="zona" class="block text-xs font-bold uppercase tracking-wider text-zinc-300 mb-2">Municipio o Parque Industrial en N.L.</label>
+            <input type="text" id="zona" placeholder="Ej. Apodaca / Santa Catarina / San Nicolás" required
+                   class="w-full bg-zinc-900 border border-zinc-700 rounded px-4 py-3 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-amber-500" />
+          </div>
+
+          <div>
+            <label for="empresa" class="block text-xs font-bold uppercase tracking-wider text-zinc-300 mb-2">Tu nombre o empresa</label>
+            <input type="text" id="empresa" placeholder="Ej. Ing. Luis / Planta Industrial" required
+                   class="w-full bg-zinc-900 border border-zinc-700 rounded px-4 py-3 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-amber-500" />
+          </div>
+
+          <div class="sm:col-span-2">
+            <label for="detalles" class="block text-xs font-bold uppercase tracking-wider text-zinc-300 mb-2">Capacidad, altura de mástil o detalles adicionales (opcional)</label>
+            <input type="text" id="detalles" placeholder="Ej. Necesito montacargas de 3 toneladas con mástil triple para descargar tráiler"
+                   class="w-full bg-zinc-900 border border-zinc-700 rounded px-4 py-3 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-amber-500" />
+          </div>
+
+          <div class="sm:col-span-2 pt-2">
+            <button type="submit" class="w-full bg-amber-500 hover:bg-amber-400 text-zinc-950 font-extrabold text-sm uppercase tracking-wider py-4 rounded transition shadow-lg shadow-amber-500/20">
+              Enviar Cotización por WhatsApp (81 3477 4194)
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-industrial-950 border-t border-zinc-800 py-10 text-sm text-zinc-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <p class="font-display font-bold text-lg uppercase text-white">Renta de montacargas en Monterrey</p>
+        <p class="text-xs text-zinc-500 mt-1">Monterrey, Nuevo León, México &bull; Atención directa: 81 3477 4194</p>
+      </div>
+      <div class="flex items-center gap-6 text-xs font-semibold uppercase tracking-wider">
+        <a href="#equipos" class="hover:text-amber-400 transition">Equipos</a>
+        <a href="#cobertura" class="hover:text-amber-400 transition">Cobertura</a>
+        <a href="https://wa.me/528134774194" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 transition">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="https://wa.me/528134774194?text=Hola%2C%20me%20interesa%20cotizar%20renta%20de%20montacargas%20en%20Monterrey."
+     target="_blank" rel="noopener" aria-label="Contactar por WhatsApp"
+     class="fixed bottom-5 right-5 z-50 bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-bold px-4 py-3.5 rounded-full shadow-2xl flex items-center gap-2 transition transform hover:scale-105">
+    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 005.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 01-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 012.9 7c0 5.45-4.44 9.89-9.89 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg>
+    <span class="text-xs uppercase tracking-wider">Cotizar</span>
+  </a>
+
+  <script>
+    function seleccionarEquipo(nombreEquipo) {
+      const select = document.getElementById('equipo');
+      for (let i = 0; i < select.options.length; i++) {
+        if (select.options[i].value === nombreEquipo) {
+          select.selectedIndex = i;
+          break;
+        }
+      }
+      document.getElementById('cotizar').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    document.getElementById('quoteForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const equipo = document.getElementById('equipo').value;
+      const tiempo = document.getElementById('tiempo').value;
+      const zona = document.getElementById('zona').value.trim();
+      const empresa = document.getElementById('empresa').value.trim();
+      const detalles = document.getElementById('detalles').value.trim();
+
+      let mensaje = `Hola, solicito cotización en Monterrey:\n` +
+                    `• *Equipo:* ${equipo}\n` +
+                    `• *Tiempo:* ${tiempo}\n` +
+                    `• *Municipio/Parque:* ${zona}\n` +
+                    `• *Contacto:* ${empresa}`;
+
+      if (detalles) {
+        mensaje += `\n• *Detalles:* ${detalles}`;
+      }
+
+      const url = `https://wa.me/528134774194?text=${encodeURIComponent(mensaje)}`;
+      window.open(url, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
